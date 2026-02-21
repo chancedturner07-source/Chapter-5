@@ -1,0 +1,17 @@
+"""
+COMP 163 - Intro to Programming
+Assignment: Chapter 5 - Loop Mastery
+Name: Chance Turner
+GitHub Username: [your username]
+Date: [2/20/26]
+
+Description:
+This program practices loops by doing four things:
+1. Making a Collatz sequence
+2. Checking if a number is prime
+3. Printing a multiplication table
+4. Making a stats dashboard and bar chart
+
+AI Usage:
+I used AI to help explain stuff and plan my code, but I wrote the program myself.
+"""
